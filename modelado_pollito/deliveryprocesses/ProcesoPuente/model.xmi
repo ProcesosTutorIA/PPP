@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:org.eclipse.epf.uma="http://www.eclipse.org/epf/uma/1.0.6/uma.ecore" xmlns:org.eclipse.epf.uma.resourcemanager="http:///org/eclipse/epf/uma/resourcemanager.ecore" xmlns:epf="http://www.eclipse.org/epf" epf:version="1.5.1">
+  <org.eclipse.epf.uma.resourcemanager:ResourceManager xmi:id="_0--JQoy3EfC21eb2UrMz3g" guid="_0--JQoy3EfC21eb2UrMz3g">
+    <resourceDescriptors xmi:id="_0--JQ4y3EfC21eb2UrMz3g" id="-EV8fmBM0PKWosLrp_vC3JQ" uri="content.xmi"/>
+  </org.eclipse.epf.uma.resourcemanager:ResourceManager>
+  <org.eclipse.epf.uma:ProcessComponent xmi:id="_0-FYcIy3EfC21eb2UrMz3g" name="ProcesoPuente" guid="_0-FYcIy3EfC21eb2UrMz3g">
+    <methodElementProperty xmi:id="_0-FYcoy3EfC21eb2UrMz3g" name="pkg_loadCheck" value="true"/>
+    <methodElementProperty xmi:id="_I2TgEIy4EfC21eb2UrMz3g" name="me_edited" value="true"/>
+    <childPackages xsi:type="org.eclipse.epf.uma:ProcessPackage" xmi:id="_4eouEIy3EfC21eb2UrMz3g" name="Requerimientos" guid="_4eouEIy3EfC21eb2UrMz3g">
+      <childPackages xsi:type="org.eclipse.epf.uma:ProcessPackage" xmi:id="_Jma48Iy5EfCMZ4XSzxLb7w" name="adquirir_materiales" guid="_Jma48Iy5EfCMZ4XSzxLb7w">
+        <processElements xsi:type="org.eclipse.epf.uma:CapabilityPattern" xmi:id="_Jma48Yy5EfCMZ4XSzxLb7w" name="adquirir_materiales" guid="_Jma48Yy5EfCMZ4XSzxLb7w" superActivities="_4eouEYy3EfC21eb2UrMz3g" variabilityType="extends">
+          <variabilityBasedOnElement xsi:type="org.eclipse.epf.uma:CapabilityPattern" href="uma://_k2RQ4Ix2EfC09vjaXKqdaQ#_k2RQ4Yx2EfC09vjaXKqdaQ"/>
+        </processElements>
+      </childPackages>
+      <processElements xsi:type="org.eclipse.epf.uma:Phase" xmi:id="_4eouEYy3EfC21eb2UrMz3g" name="Requerimientos" guid="_4eouEYy3EfC21eb2UrMz3g" presentationName="Requerimientos" superActivities="_0-FYcYy3EfC21eb2UrMz3g" breakdownElements="_Jma48Yy5EfCMZ4XSzxLb7w"/>
+    </childPackages>
+    <childPackages xsi:type="org.eclipse.epf.uma:ProcessPackage" xmi:id="_PWgBMIy5EfCMZ4XSzxLb7w" name="Diseño" guid="_PWgBMIy5EfCMZ4XSzxLb7w">
+      <childPackages xsi:type="org.eclipse.epf.uma:ProcessPackage" xmi:id="_QrdB8Iy5EfCMZ4XSzxLb7w" name="diseniar_puente" guid="_QrdB8Iy5EfCMZ4XSzxLb7w">
+        <processElements xsi:type="org.eclipse.epf.uma:CapabilityPattern" xmi:id="_QrdB8Yy5EfCMZ4XSzxLb7w" name="diseniar_puente" guid="_QrdB8Yy5EfCMZ4XSzxLb7w" superActivities="_PWgBMYy5EfCMZ4XSzxLb7w" variabilityType="extends">
+          <variabilityBasedOnElement xsi:type="org.eclipse.epf.uma:CapabilityPattern" href="uma://_RPxLYIx2EfC09vjaXKqdaQ#_RPxLYYx2EfC09vjaXKqdaQ"/>
+        </processElements>
+      </childPackages>
+      <processElements xsi:type="org.eclipse.epf.uma:Phase" xmi:id="_PWgBMYy5EfCMZ4XSzxLb7w" name="Diseño" guid="_PWgBMYy5EfCMZ4XSzxLb7w" presentationName="Diseño" superActivities="_0-FYcYy3EfC21eb2UrMz3g" breakdownElements="_QrdB8Yy5EfCMZ4XSzxLb7w"/>
+    </childPackages>
+    <process xsi:type="org.eclipse.epf.uma:DeliveryProcess" xmi:id="_0-FYcYy3EfC21eb2UrMz3g" name="ProcesoPuente" guid="_0-FYcYy3EfC21eb2UrMz3g" presentationName="ProcesoPuente" breakdownElements="_4eouEYy3EfC21eb2UrMz3g _PWgBMYy5EfCMZ4XSzxLb7w">
+      <presentation xmi:id="-EV8fmBM0PKWosLrp_vC3JQ" href="uma://-EV8fmBM0PKWosLrp_vC3JQ#-EV8fmBM0PKWosLrp_vC3JQ"/>
+      <includesPatterns href="uma://_RPxLYIx2EfC09vjaXKqdaQ#_RPxLYYx2EfC09vjaXKqdaQ"/>
+      <includesPatterns href="uma://_k2RQ4Ix2EfC09vjaXKqdaQ#_k2RQ4Yx2EfC09vjaXKqdaQ"/>
+    </process>
+  </org.eclipse.epf.uma:ProcessComponent>
+</xmi:XMI>

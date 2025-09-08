@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:org.eclipse.epf.uma="http://www.eclipse.org/epf/uma/1.0.6/uma.ecore" xmlns:org.eclipse.epf.uma.resourcemanager="http:///org/eclipse/epf/uma/resourcemanager.ecore" xmlns:epf="http://www.eclipse.org/epf" epf:version="1.5.1">
+  <org.eclipse.epf.uma.resourcemanager:ResourceManager xmi:id="_EZy8sYyxEfC21eb2UrMz3g" guid="_EZy8sYyxEfC21eb2UrMz3g">
+    <subManagers xmi:id="_IhcHgIyxEfC21eb2UrMz3g" href="uma://_8ZqAoIrfEfCTkMxIL77GAw#_IhcHgIyxEfC21eb2UrMz3g"/>
+    <subManagers xmi:id="_IhvpgIyxEfC21eb2UrMz3g" href="uma://_y67bQIxyEfC09vjaXKqdaQ#_IhvpgIyxEfC21eb2UrMz3g"/>
+    <resourceDescriptors xmi:id="_EZy8soyxEfC21eb2UrMz3g" id="_EZy8sIyxEfC21eb2UrMz3g" uri=""/>
+    <resourceDescriptors xmi:id="_IhcHgYyxEfC21eb2UrMz3g" id="_8ZqAoIrfEfCTkMxIL77GAw" uri="new_plug-in/plugin.xmi"/>
+    <resourceDescriptors xmi:id="_IhvpgYyxEfC21eb2UrMz3g" id="_y67bQIxyEfC09vjaXKqdaQ" uri="modelado_pollito/plugin.xmi"/>
+    <resourceDescriptors xmi:id="_IjHigIyxEfC21eb2UrMz3g" id="_7Hq0UIrfEfCTkMxIL77GAw" uri=""/>
+  </org.eclipse.epf.uma.resourcemanager:ResourceManager>
+  <org.eclipse.epf.uma:MethodLibrary xmi:id="_7Hq0UIrfEfCTkMxIL77GAw" name="Modelos" guid="_7Hq0UIrfEfCTkMxIL77GAw">
+    <methodElementProperty xmi:id="_EbSKcIyxEfC21eb2UrMz3g" name="library_synFree" value="true"/>
+    <methodPlugins xmi:id="_8ZqAoIrfEfCTkMxIL77GAw" href="uma://_8ZqAoIrfEfCTkMxIL77GAw#_8ZqAoIrfEfCTkMxIL77GAw"/>
+    <methodPlugins xmi:id="_y67bQIxyEfC09vjaXKqdaQ" href="uma://_y67bQIxyEfC09vjaXKqdaQ#_y67bQIxyEfC09vjaXKqdaQ"/>
+  </org.eclipse.epf.uma:MethodLibrary>
+</xmi:XMI>

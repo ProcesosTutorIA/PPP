@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.2/notation" xmlns:uml="http://www.eclipse.org/uml2/3.0.0/UML">
+  <uml:Activity xmi:id="_KAivIIx3EfC09vjaXKqdaQ" name="construir_puente">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_KAivIYx3EfC09vjaXKqdaQ" source="uma_element">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_KAivIox3EfC09vjaXKqdaQ" key="uri" value="uma://_qTypgIx2EfC09vjaXKqdaQ#_qTypgYx2EfC09vjaXKqdaQ"/>
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_KAivI4x3EfC09vjaXKqdaQ" key="type" value="Activity"/>
+    </eAnnotations>
+    <node xmi:type="uml:ActivityParameterNode" xmi:id="_KA0b8Ix3EfC09vjaXKqdaQ" name="Definir Requisitos" outgoing="_eEKzsIyyEfC21eb2UrMz3g" incoming="_Oc5lsIx3EfC09vjaXKqdaQ">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_KA0b8Yx3EfC09vjaXKqdaQ" source="uma_element">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_KA0b8ox3EfC09vjaXKqdaQ" key="uri" value="uma://_qTypgIx2EfC09vjaXKqdaQ#_HfgVwIx3EfC09vjaXKqdaQ"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_KA0b84x3EfC09vjaXKqdaQ" key="type" value="Task"/>
+      </eAnnotations>
+    </node>
+    <node xmi:type="uml:ActivityParameterNode" xmi:id="_KA0b9Ix3EfC09vjaXKqdaQ" name="Adquirir materiales" outgoing="_fa9ngIyyEfC21eb2UrMz3g" incoming="_eurwUIyyEfC21eb2UrMz3g">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_KA0b9Yx3EfC09vjaXKqdaQ" source="uma_element">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_KA0b9ox3EfC09vjaXKqdaQ" key="uri" value="uma://_qTypgIx2EfC09vjaXKqdaQ#_Ht0ekIx3EfC09vjaXKqdaQ"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_KA0b94x3EfC09vjaXKqdaQ" key="type" value="Task"/>
+      </eAnnotations>
+    </node>
+    <node xmi:type="uml:ActivityParameterNode" xmi:id="_KA0b-Ix3EfC09vjaXKqdaQ" name="Diseñar puente" outgoing="_eurwUIyyEfC21eb2UrMz3g" incoming="_eEKzsIyyEfC21eb2UrMz3g">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_KA0b-Yx3EfC09vjaXKqdaQ" source="uma_element">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_KA0b-ox3EfC09vjaXKqdaQ" key="uri" value="uma://_qTypgIx2EfC09vjaXKqdaQ#_Ij2HoIx3EfC09vjaXKqdaQ"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_KA0b-4x3EfC09vjaXKqdaQ" key="type" value="Task"/>
+      </eAnnotations>
+    </node>
+    <node xmi:type="uml:ActivityParameterNode" xmi:id="_KA0b_Ix3EfC09vjaXKqdaQ" name="Construir puente" outgoing="_Qkar0Ix3EfC09vjaXKqdaQ" incoming="_fa9ngIyyEfC21eb2UrMz3g">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_KA0b_Yx3EfC09vjaXKqdaQ" source="uma_element">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_KA0b_ox3EfC09vjaXKqdaQ" key="uri" value="uma://_qTypgIx2EfC09vjaXKqdaQ#_Ix_4YIx3EfC09vjaXKqdaQ"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_KA0b_4x3EfC09vjaXKqdaQ" key="type" value="Task"/>
+      </eAnnotations>
+    </node>
+    <node xmi:type="uml:InitialNode" xmi:id="_MI3tkIx3EfC09vjaXKqdaQ" outgoing="_Oc5lsIx3EfC09vjaXKqdaQ"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_M--2MIx3EfC09vjaXKqdaQ" incoming="_Qkar0Ix3EfC09vjaXKqdaQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Oc5lsIx3EfC09vjaXKqdaQ" source="_MI3tkIx3EfC09vjaXKqdaQ" target="_KA0b8Ix3EfC09vjaXKqdaQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Qkar0Ix3EfC09vjaXKqdaQ" source="_KA0b_Ix3EfC09vjaXKqdaQ" target="_M--2MIx3EfC09vjaXKqdaQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_eEKzsIyyEfC21eb2UrMz3g" source="_KA0b8Ix3EfC09vjaXKqdaQ" target="_KA0b-Ix3EfC09vjaXKqdaQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_eurwUIyyEfC21eb2UrMz3g" source="_KA0b-Ix3EfC09vjaXKqdaQ" target="_KA0b9Ix3EfC09vjaXKqdaQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_fa9ngIyyEfC21eb2UrMz3g" source="_KA0b9Ix3EfC09vjaXKqdaQ" target="_KA0b_Ix3EfC09vjaXKqdaQ"/>
+  </uml:Activity>
+  <notation:Diagram xmi:id="_KAivJIx3EfC09vjaXKqdaQ" type="AD" element="_KAivIIx3EfC09vjaXKqdaQ" name="construir_puente" measurementUnit="Pixel">
+    <children xmi:type="notation:Node" xmi:id="_KA1qEIx3EfC09vjaXKqdaQ" type="1009" element="_KA0b8Ix3EfC09vjaXKqdaQ">
+      <children xmi:type="notation:Node" xmi:id="_KA1qFox3EfC09vjaXKqdaQ" type="4008"/>
+      <styles xmi:type="notation:FontStyle" xmi:id="_KA1qEYx3EfC09vjaXKqdaQ" fontName="Arial" fontHeight="8"/>
+      <styles xmi:type="notation:DescriptionStyle" xmi:id="_KA1qEox3EfC09vjaXKqdaQ"/>
+      <styles xmi:type="notation:FillStyle" xmi:id="_KA1qE4x3EfC09vjaXKqdaQ"/>
+      <styles xmi:type="notation:LineStyle" xmi:id="_KA1qFIx3EfC09vjaXKqdaQ" lineColor="0"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_KA1qFYx3EfC09vjaXKqdaQ" x="310" y="80"/>
+    </children>
+    <children xmi:type="notation:Node" xmi:id="_KA1qF4x3EfC09vjaXKqdaQ" type="1009" element="_KA0b9Ix3EfC09vjaXKqdaQ">
+      <children xmi:type="notation:Node" xmi:id="_KA2RIIx3EfC09vjaXKqdaQ" type="4008"/>
+      <styles xmi:type="notation:FontStyle" xmi:id="_KA1qGIx3EfC09vjaXKqdaQ" fontName="Arial" fontHeight="8"/>
+      <styles xmi:type="notation:DescriptionStyle" xmi:id="_KA1qGYx3EfC09vjaXKqdaQ"/>
+      <styles xmi:type="notation:FillStyle" xmi:id="_KA1qGox3EfC09vjaXKqdaQ"/>
+      <styles xmi:type="notation:LineStyle" xmi:id="_KA1qG4x3EfC09vjaXKqdaQ" lineColor="0"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_KA1qHIx3EfC09vjaXKqdaQ" x="320" y="255"/>
+    </children>
+    <children xmi:type="notation:Node" xmi:id="_KA2RIYx3EfC09vjaXKqdaQ" type="1009" element="_KA0b-Ix3EfC09vjaXKqdaQ">
+      <children xmi:type="notation:Node" xmi:id="_KA2RJ4x3EfC09vjaXKqdaQ" type="4008"/>
+      <styles xmi:type="notation:FontStyle" xmi:id="_KA2RIox3EfC09vjaXKqdaQ" fontName="Arial" fontHeight="8"/>
+      <styles xmi:type="notation:DescriptionStyle" xmi:id="_KA2RI4x3EfC09vjaXKqdaQ"/>
+      <styles xmi:type="notation:FillStyle" xmi:id="_KA2RJIx3EfC09vjaXKqdaQ"/>
+      <styles xmi:type="notation:LineStyle" xmi:id="_KA2RJYx3EfC09vjaXKqdaQ" lineColor="0"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_KA2RJox3EfC09vjaXKqdaQ" x="340" y="150"/>
+    </children>
+    <children xmi:type="notation:Node" xmi:id="_KA2RKIx3EfC09vjaXKqdaQ" type="1009" element="_KA0b_Ix3EfC09vjaXKqdaQ">
+      <children xmi:type="notation:Node" xmi:id="_KA2RLox3EfC09vjaXKqdaQ" type="4008"/>
+      <styles xmi:type="notation:FontStyle" xmi:id="_KA2RKYx3EfC09vjaXKqdaQ" fontName="Arial" fontHeight="8"/>
+      <styles xmi:type="notation:DescriptionStyle" xmi:id="_KA2RKox3EfC09vjaXKqdaQ"/>
+      <styles xmi:type="notation:FillStyle" xmi:id="_KA2RK4x3EfC09vjaXKqdaQ"/>
+      <styles xmi:type="notation:LineStyle" xmi:id="_KA2RLIx3EfC09vjaXKqdaQ" lineColor="0"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_KA2RLYx3EfC09vjaXKqdaQ" x="320" y="350"/>
+    </children>
+    <children xmi:type="notation:Node" xmi:id="_MI4UoIx3EfC09vjaXKqdaQ" type="1004" element="_MI3tkIx3EfC09vjaXKqdaQ">
+      <children xmi:type="notation:Node" xmi:id="_MI47sIx3EfC09vjaXKqdaQ" type="4003">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_MI47sYx3EfC09vjaXKqdaQ" y="5"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_MI4UoYx3EfC09vjaXKqdaQ" fontName="Arial" fontHeight="8"/>
+      <styles xmi:type="notation:DescriptionStyle" xmi:id="_MI4Uoox3EfC09vjaXKqdaQ"/>
+      <styles xmi:type="notation:FillStyle" xmi:id="_MI4Uo4x3EfC09vjaXKqdaQ"/>
+      <styles xmi:type="notation:LineStyle" xmi:id="_MI4UpIx3EfC09vjaXKqdaQ" lineColor="0"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MI4UpYx3EfC09vjaXKqdaQ" x="340" y="25"/>
+    </children>
+    <children xmi:type="notation:Node" xmi:id="_M_AEUIx3EfC09vjaXKqdaQ" type="1001" element="_M--2MIx3EfC09vjaXKqdaQ">
+      <children xmi:type="notation:Node" xmi:id="_M_ArYIx3EfC09vjaXKqdaQ" type="4001">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_M_ArYYx3EfC09vjaXKqdaQ" y="5"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_M_AEUYx3EfC09vjaXKqdaQ" fontName="Arial" fontHeight="8"/>
+      <styles xmi:type="notation:DescriptionStyle" xmi:id="_M_AEUox3EfC09vjaXKqdaQ"/>
+      <styles xmi:type="notation:FillStyle" xmi:id="_M_AEU4x3EfC09vjaXKqdaQ"/>
+      <styles xmi:type="notation:LineStyle" xmi:id="_M_AEVIx3EfC09vjaXKqdaQ" lineColor="0"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_M_AEVYx3EfC09vjaXKqdaQ" x="355" y="440"/>
+    </children>
+    <styles xmi:type="notation:PageStyle" xmi:id="_KAivJYx3EfC09vjaXKqdaQ"/>
+    <styles xmi:type="notation:GuideStyle" xmi:id="_KAivJox3EfC09vjaXKqdaQ"/>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_KAivJ4x3EfC09vjaXKqdaQ"/>
+    <edges xmi:type="notation:Edge" xmi:id="_Oc9QEIx3EfC09vjaXKqdaQ" type="3001" element="_Oc5lsIx3EfC09vjaXKqdaQ" source="_MI4UoIx3EfC09vjaXKqdaQ" target="_KA1qEIx3EfC09vjaXKqdaQ">
+      <children xmi:type="notation:Node" xmi:id="_Oc93IIx3EfC09vjaXKqdaQ" type="4012">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_Oc93IYx3EfC09vjaXKqdaQ" y="40"/>
+      </children>
+      <styles xmi:type="notation:RoutingStyle" xmi:id="_Oc9QEYx3EfC09vjaXKqdaQ"/>
+      <styles xmi:type="notation:FontStyle" xmi:id="_Oc9QEox3EfC09vjaXKqdaQ" fontName="Arial" fontHeight="8"/>
+      <styles xmi:type="notation:LineStyle" xmi:id="_Oc9QE4x3EfC09vjaXKqdaQ" lineColor="0"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Oc9QFIx3EfC09vjaXKqdaQ" points="[-4, 10, 9, -39]$[-15, 25, -2, -24]"/>
+    </edges>
+    <edges xmi:type="notation:Edge" xmi:id="_Qkb58Ix3EfC09vjaXKqdaQ" type="3001" element="_Qkar0Ix3EfC09vjaXKqdaQ" source="_KA2RKIx3EfC09vjaXKqdaQ" target="_M_AEUIx3EfC09vjaXKqdaQ">
+      <children xmi:type="notation:Node" xmi:id="_Qkb59Yx3EfC09vjaXKqdaQ" type="4012">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_Qkb59ox3EfC09vjaXKqdaQ" y="40"/>
+      </children>
+      <styles xmi:type="notation:RoutingStyle" xmi:id="_Qkb58Yx3EfC09vjaXKqdaQ"/>
+      <styles xmi:type="notation:FontStyle" xmi:id="_Qkb58ox3EfC09vjaXKqdaQ" fontName="Arial" fontHeight="8"/>
+      <styles xmi:type="notation:LineStyle" xmi:id="_Qkb584x3EfC09vjaXKqdaQ" lineColor="0"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Qkb59Ix3EfC09vjaXKqdaQ" points="[11, 30, -14, -37]$[25, 66, 0, -1]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_QkchAIx3EfC09vjaXKqdaQ" id="(0.5432098765432098,0.9183673469387755)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_QkchAYx3EfC09vjaXKqdaQ" id="(0.5833333333333334,0.125)"/>
+    </edges>
+    <edges xmi:type="notation:Edge" xmi:id="_eEMB0IyyEfC21eb2UrMz3g" type="3001" element="_eEKzsIyyEfC21eb2UrMz3g" source="_KA1qEIx3EfC09vjaXKqdaQ" target="_KA2RIYx3EfC09vjaXKqdaQ">
+      <children xmi:type="notation:Node" xmi:id="_eEMo4IyyEfC21eb2UrMz3g" type="4012">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_eEMo4YyyEfC21eb2UrMz3g" y="40"/>
+      </children>
+      <styles xmi:type="notation:RoutingStyle" xmi:id="_eEMB0YyyEfC21eb2UrMz3g"/>
+      <styles xmi:type="notation:FontStyle" xmi:id="_eEMB0oyyEfC21eb2UrMz3g" fontName="Arial" fontHeight="8"/>
+      <styles xmi:type="notation:LineStyle" xmi:id="_eEMB04yyEfC21eb2UrMz3g" lineColor="0"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_eEMB1IyyEfC21eb2UrMz3g" points="[12, 25, -13, -45]$[62, 70, 37, 0]"/>
+    </edges>
+    <edges xmi:type="notation:Edge" xmi:id="_eus-cIyyEfC21eb2UrMz3g" type="3001" element="_eurwUIyyEfC21eb2UrMz3g" source="_KA2RIYx3EfC09vjaXKqdaQ" target="_KA1qF4x3EfC09vjaXKqdaQ">
+      <children xmi:type="notation:Node" xmi:id="_eutlgIyyEfC21eb2UrMz3g" type="4012">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_eutlgYyyEfC21eb2UrMz3g" y="40"/>
+      </children>
+      <styles xmi:type="notation:RoutingStyle" xmi:id="_eus-cYyyEfC21eb2UrMz3g"/>
+      <styles xmi:type="notation:FontStyle" xmi:id="_eus-coyyEfC21eb2UrMz3g" fontName="Arial" fontHeight="8"/>
+      <styles xmi:type="notation:LineStyle" xmi:id="_eus-c4yyEfC21eb2UrMz3g" lineColor="0"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_eus-dIyyEfC21eb2UrMz3g" points="[-2, 4, 12, -80]$[-59, 89, -45, 5]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_euuzoIyyEfC21eb2UrMz3g" id="(0.527027027027027,0.9183673469387755)"/>
+    </edges>
+    <edges xmi:type="notation:Edge" xmi:id="_fa9ngoyyEfC21eb2UrMz3g" type="3001" element="_fa9ngIyyEfC21eb2UrMz3g" source="_KA1qF4x3EfC09vjaXKqdaQ" target="_KA2RKIx3EfC09vjaXKqdaQ">
+      <children xmi:type="notation:Node" xmi:id="_fa9nh4yyEfC21eb2UrMz3g" type="4012">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_fa9niIyyEfC21eb2UrMz3g" y="40"/>
+      </children>
+      <styles xmi:type="notation:RoutingStyle" xmi:id="_fa9ng4yyEfC21eb2UrMz3g"/>
+      <styles xmi:type="notation:FontStyle" xmi:id="_fa9nhIyyEfC21eb2UrMz3g" fontName="Arial" fontHeight="8"/>
+      <styles xmi:type="notation:LineStyle" xmi:id="_fa9nhYyyEfC21eb2UrMz3g" lineColor="0"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_fa9nhoyyEfC21eb2UrMz3g" points="[-8, 25, 0, -57]$[-11, 71, -3, -11]"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fa9niYyyEfC21eb2UrMz3g" id="(0.4567901234567901,0.22448979591836735)"/>
+    </edges>
+  </notation:Diagram>
+</xmi:XMI>

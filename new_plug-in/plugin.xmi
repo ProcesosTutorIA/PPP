@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:org.eclipse.epf.uma="http://www.eclipse.org/epf/uma/1.0.6/uma.ecore" xmlns:org.eclipse.epf.uma.resourcemanager="http:///org/eclipse/epf/uma/resourcemanager.ecore" xmlns:epf="http://www.eclipse.org/epf" epf:version="1.5.1">
+  <org.eclipse.epf.uma.resourcemanager:ResourceManager xmi:id="_IhcHgIyxEfC21eb2UrMz3g" guid="_IhcHgIyxEfC21eb2UrMz3g"/>
+  <org.eclipse.epf.uma:MethodPlugin xmi:id="_8ZqAoIrfEfCTkMxIL77GAw" name="new_plug-in" guid="_8ZqAoIrfEfCTkMxIL77GAw">
+    <methodElementProperty xmi:id="_IhcukIyxEfC21eb2UrMz3g" name="plugin_synFree" value="true"/>
+    <methodPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_IhOsIIyxEfC21eb2UrMz3g" name="Content" guid="_IhOsIIyxEfC21eb2UrMz3g">
+      <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_IhOsIYyxEfC21eb2UrMz3g" name="Categories" guid="_IhOsIYyxEfC21eb2UrMz3g">
+        <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_IhOsIoyxEfC21eb2UrMz3g" name="Domains" guid="_IhOsIoyxEfC21eb2UrMz3g"/>
+        <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_IhOsI4yxEfC21eb2UrMz3g" name="Disciplines" guid="_IhOsI4yxEfC21eb2UrMz3g"/>
+        <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_IhOsJIyxEfC21eb2UrMz3g" name="RoleSets" guid="_IhOsJIyxEfC21eb2UrMz3g"/>
+        <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_IhOsJYyxEfC21eb2UrMz3g" name="WP Types" guid="_IhOsJYyxEfC21eb2UrMz3g"/>
+        <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_IhOsJoyxEfC21eb2UrMz3g" name="Tools" guid="_IhOsJoyxEfC21eb2UrMz3g"/>
+        <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_IhOsJ4yxEfC21eb2UrMz3g" name="StandardCategories" guid="_IhOsJ4yxEfC21eb2UrMz3g"/>
+        <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_IhOsKIyxEfC21eb2UrMz3g" name="CustomCategories" guid="_IhOsKIyxEfC21eb2UrMz3g">
+          <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_IhOsKYyxEfC21eb2UrMz3g" name="Hidden" guid="_IhOsKYyxEfC21eb2UrMz3g">
+            <contentElements xsi:type="org.eclipse.epf.uma:CustomCategory" xmi:id="_IhOsKoyxEfC21eb2UrMz3g" name="Custom Categories" guid="_IhOsKoyxEfC21eb2UrMz3g"/>
+          </childPackages>
+        </childPackages>
+      </childPackages>
+      <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_IhOsK4yxEfC21eb2UrMz3g" name="CoreContent" guid="_IhOsK4yxEfC21eb2UrMz3g">
+        <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_aeXKYIrgEfCTkMxIL77GAw" name="example" guid="_aeXKYIrgEfCTkMxIL77GAw" presentationName="example" briefDescription="this is a example">
+          <methodElementProperty xmi:id="_IiHc8IyxEfC21eb2UrMz3g" name="pkg_loadCheck" value="true"/>
+          <methodElementProperty xmi:id="_IiHc8YyxEfC21eb2UrMz3g" name="me_edited" value="true"/>
+          <contentElements xsi:type="org.eclipse.epf.uma:Role" xmi:id="_gmzIQIrgEfCTkMxIL77GAw" name="new_role" guid="_gmzIQIrgEfCTkMxIL77GAw" presentationName="New Role"/>
+          <contentElements xsi:type="org.eclipse.epf.uma:Task" xmi:id="_hszuEIrgEfCTkMxIL77GAw" name="new_task1" guid="_hszuEIrgEfCTkMxIL77GAw" presentationName="New Task">
+            <methodElementProperty xmi:id="_IiIrEIyxEfC21eb2UrMz3g" name="me_edited" value="true"/>
+          </contentElements>
+        </childPackages>
+      </childPackages>
+      <childPackages xsi:type="org.eclipse.epf.uma:ProcessPackage" xmi:id="_IhOsLIyxEfC21eb2UrMz3g" name="CapabilityPatterns" guid="_IhOsLIyxEfC21eb2UrMz3g"/>
+    </methodPackages>
+    <methodPackages xsi:type="org.eclipse.epf.uma:ProcessPackage" xmi:id="_IhOsLYyxEfC21eb2UrMz3g" name="DeliveryProcesses" guid="_IhOsLYyxEfC21eb2UrMz3g">
+      <childPackages xsi:type="org.eclipse.epf.uma:ProcessPackage" xmi:id="_egNPMIrgEfCTkMxIL77GAw" name="new_pack" guid="_egNPMIrgEfCTkMxIL77GAw">
+        <methodElementProperty xmi:id="_IiIrEYyxEfC21eb2UrMz3g" name="pkg_loadCheck" value="true"/>
+      </childPackages>
+    </methodPackages>
+    <methodPackages xsi:type="org.eclipse.epf.uma:ProcessPackage" xmi:id="_IhOsLoyxEfC21eb2UrMz3g" name="ProcessContributions" guid="_IhOsLoyxEfC21eb2UrMz3g"/>
+  </org.eclipse.epf.uma:MethodPlugin>
+</xmi:XMI>

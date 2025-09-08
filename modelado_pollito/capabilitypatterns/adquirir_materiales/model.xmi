@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:org.eclipse.epf.uma="http://www.eclipse.org/epf/uma/1.0.6/uma.ecore" xmlns:org.eclipse.epf.uma.resourcemanager="http:///org/eclipse/epf/uma/resourcemanager.ecore" xmlns:epf="http://www.eclipse.org/epf" epf:version="1.5.1">
+  <org.eclipse.epf.uma.resourcemanager:ResourceManager xmi:id="_IjUW0IyxEfC21eb2UrMz3g" guid="_IjUW0IyxEfC21eb2UrMz3g">
+    <resourceDescriptors xmi:id="_IjU94IyxEfC21eb2UrMz3g" id="-lj6sYjrj203MRXYXcCaVTA" uri="content.xmi"/>
+  </org.eclipse.epf.uma.resourcemanager:ResourceManager>
+  <org.eclipse.epf.uma:ProcessComponent xmi:id="_k2RQ4Ix2EfC09vjaXKqdaQ" name="adquirir_materiales" guid="_k2RQ4Ix2EfC09vjaXKqdaQ">
+    <methodElementProperty xmi:id="_IiOKooyxEfC21eb2UrMz3g" name="pkg_loadCheck" value="true"/>
+    <methodElementProperty xmi:id="_IiOKo4yxEfC21eb2UrMz3g" name="me_edited" value="true"/>
+    <processElements xsi:type="org.eclipse.epf.uma:TaskDescriptor" xmi:id="_lqrwYIx2EfC09vjaXKqdaQ" name="definir_requisitos" guid="_lqrwYIx2EfC09vjaXKqdaQ" presentationName="Definir Requisitos" briefDescription="Lista de requisitos (ejemplo: puente soporta al pollito, materiales limitados)." superActivities="_k2RQ4Yx2EfC09vjaXKqdaQ" output="_lqrwY4x2EfC09vjaXKqdaQ" performedPrimarilyBy="_lqrwYYx2EfC09vjaXKqdaQ">
+      <methodElementProperty xmi:id="_IiP_0IyxEfC21eb2UrMz3g" name="me_references" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot; standalone=&quot;no&quot;?>&lt;me_references udtList=&quot;&quot;/>"/>
+      <Task href="uma://_y67bQIxyEfC09vjaXKqdaQ#_33rMoIxzEfC09vjaXKqdaQ"/>
+    </processElements>
+    <processElements xsi:type="org.eclipse.epf.uma:RoleDescriptor" xmi:id="_lqrwYYx2EfC09vjaXKqdaQ" name="analista" guid="_lqrwYYx2EfC09vjaXKqdaQ" presentationName="Analista" briefDescription="Se encarga de obtener la lista de requisitos, como: la distancia y como camina el pollito; el tipo de material a usar; etc." isPlanned="false" superActivities="_k2RQ4Yx2EfC09vjaXKqdaQ" modifies="_lqrwY4x2EfC09vjaXKqdaQ _lqs-gYx2EfC09vjaXKqdaQ" responsibleFor="_lqs-gYx2EfC09vjaXKqdaQ _lqrwY4x2EfC09vjaXKqdaQ">
+      <methodElementProperty xmi:id="_IiQm4IyxEfC21eb2UrMz3g" name="descriptor_createdByReference" value="true"/>
+      <methodElementProperty xmi:id="_IiQm4YyxEfC21eb2UrMz3g" name="me_references" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot; standalone=&quot;no&quot;?>&lt;me_references udtList=&quot;&quot;/>"/>
+      <Role href="uma://_y67bQIxyEfC09vjaXKqdaQ#_b4aFYIxzEfC09vjaXKqdaQ"/>
+    </processElements>
+    <processElements xsi:type="org.eclipse.epf.uma:WorkProductDescriptor" xmi:id="_lqrwY4x2EfC09vjaXKqdaQ" name="documento_de_requisitos" guid="_lqrwY4x2EfC09vjaXKqdaQ" presentationName="Documento de requisitos" briefDescription="Documento que describe como debe ser el puente" isPlanned="false" superActivities="_k2RQ4Yx2EfC09vjaXKqdaQ">
+      <methodElementProperty xmi:id="_IiRN8IyxEfC21eb2UrMz3g" name="descriptor_createdByReference" value="true"/>
+      <methodElementProperty xmi:id="_IiRN8YyxEfC21eb2UrMz3g" name="me_references" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot; standalone=&quot;no&quot;?>&lt;me_references udtList=&quot;&quot;/>"/>
+      <WorkProduct href="uma://_y67bQIxyEfC09vjaXKqdaQ#_hXhkAIx0EfC09vjaXKqdaQ"/>
+    </processElements>
+    <processElements xsi:type="org.eclipse.epf.uma:WorkProductDescriptor" xmi:id="_lqs-gYx2EfC09vjaXKqdaQ" name="lista_y_acopio_de_materiales" guid="_lqs-gYx2EfC09vjaXKqdaQ" presentationName="Lista y acopio de materiales" briefDescription="Lista de materiales con las cantidades que se necesitan" isPlanned="false" superActivities="_k2RQ4Yx2EfC09vjaXKqdaQ">
+      <methodElementProperty xmi:id="_IiScEIyxEfC21eb2UrMz3g" name="descriptor_createdByReference" value="true"/>
+      <methodElementProperty xmi:id="_IiScEYyxEfC21eb2UrMz3g" name="me_references" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot; standalone=&quot;no&quot;?>&lt;me_references udtList=&quot;&quot;/>"/>
+      <WorkProduct href="uma://_y67bQIxyEfC09vjaXKqdaQ#_pHuJ4Ix0EfC09vjaXKqdaQ"/>
+    </processElements>
+    <processElements xsi:type="org.eclipse.epf.uma:WorkOrder" xmi:id="_c-RkcYx3EfC09vjaXKqdaQ" guid="_c-RkcYx3EfC09vjaXKqdaQ" pred="_lqrwYIx2EfC09vjaXKqdaQ"/>
+    <processElements xsi:type="org.eclipse.epf.uma:TaskDescriptor" xmi:id="_H1U9gIyzEfC21eb2UrMz3g" name="disear_puente" guid="_H1U9gIyzEfC21eb2UrMz3g" presentationName="Diseñar puente" briefDescription="Boceto del puente" superActivities="_k2RQ4Yx2EfC09vjaXKqdaQ" linkToPredecessor="_MWjtAIyzEfC21eb2UrMz3g" mandatoryInput="_lqs-gYx2EfC09vjaXKqdaQ _lqrwY4x2EfC09vjaXKqdaQ" output="_H1U9g4yzEfC21eb2UrMz3g" performedPrimarilyBy="_H1U9gYyzEfC21eb2UrMz3g">
+      <methodElementProperty xmi:id="_H1eHcIyzEfC21eb2UrMz3g" name="me_references" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot; standalone=&quot;no&quot;?>&lt;me_references udtList=&quot;&quot;/>"/>
+      <Task href="uma://_y67bQIxyEfC09vjaXKqdaQ#_7r8IcIxzEfC09vjaXKqdaQ"/>
+    </processElements>
+    <processElements xsi:type="org.eclipse.epf.uma:RoleDescriptor" xmi:id="_H1U9gYyzEfC21eb2UrMz3g" name="diseador" guid="_H1U9gYyzEfC21eb2UrMz3g" presentationName="Diseñador" briefDescription="Este se ecarga de crear bocetos y definir la idea del puente" isPlanned="false" superActivities="_k2RQ4Yx2EfC09vjaXKqdaQ" modifies="_H1U9g4yzEfC21eb2UrMz3g" responsibleFor="_H1U9g4yzEfC21eb2UrMz3g">
+      <methodElementProperty xmi:id="_H1U9goyzEfC21eb2UrMz3g" name="descriptor_createdByReference" value="true"/>
+      <methodElementProperty xmi:id="_H1eHcoyzEfC21eb2UrMz3g" name="me_references" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot; standalone=&quot;no&quot;?>&lt;me_references udtList=&quot;&quot;/>"/>
+      <Role href="uma://_y67bQIxyEfC09vjaXKqdaQ#_LUrNUIxzEfC09vjaXKqdaQ"/>
+    </processElements>
+    <processElements xsi:type="org.eclipse.epf.uma:WorkProductDescriptor" xmi:id="_H1U9g4yzEfC21eb2UrMz3g" name="boceto_del_puente" guid="_H1U9g4yzEfC21eb2UrMz3g" presentationName="Boceto del puente" briefDescription="Como debe ser el puente" isPlanned="false" superActivities="_k2RQ4Yx2EfC09vjaXKqdaQ">
+      <methodElementProperty xmi:id="_H1U9hIyzEfC21eb2UrMz3g" name="descriptor_createdByReference" value="true"/>
+      <methodElementProperty xmi:id="_H1eHcYyzEfC21eb2UrMz3g" name="me_references" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot; standalone=&quot;no&quot;?>&lt;me_references udtList=&quot;&quot;/>"/>
+      <WorkProduct href="uma://_y67bQIxyEfC09vjaXKqdaQ#_zdVS0Ix0EfC09vjaXKqdaQ"/>
+    </processElements>
+    <processElements xsi:type="org.eclipse.epf.uma:TaskDescriptor" xmi:id="_JHlPkIyzEfC21eb2UrMz3g" name="adquirir_materiales" guid="_JHlPkIyzEfC21eb2UrMz3g" presentationName="Adquirir materiales" superActivities="_k2RQ4Yx2EfC09vjaXKqdaQ" linkToPredecessor="_J5B6oIyzEfC21eb2UrMz3g" mandatoryInput="_lqrwY4x2EfC09vjaXKqdaQ" output="_lqs-gYx2EfC09vjaXKqdaQ" performedPrimarilyBy="_lqrwYYx2EfC09vjaXKqdaQ">
+      <methodElementProperty xmi:id="_JHvAkIyzEfC21eb2UrMz3g" name="me_references" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot; standalone=&quot;no&quot;?>&lt;me_references udtList=&quot;&quot;/>"/>
+      <Task href="uma://_y67bQIxyEfC09vjaXKqdaQ#_NJngQIx0EfC09vjaXKqdaQ"/>
+    </processElements>
+    <processElements xsi:type="org.eclipse.epf.uma:WorkOrder" xmi:id="_J5B6oIyzEfC21eb2UrMz3g" guid="_J5B6oIyzEfC21eb2UrMz3g" pred="_H1U9gIyzEfC21eb2UrMz3g"/>
+    <processElements xsi:type="org.eclipse.epf.uma:WorkOrder" xmi:id="_MWjtAIyzEfC21eb2UrMz3g" guid="_MWjtAIyzEfC21eb2UrMz3g" pred="_lqrwYIx2EfC09vjaXKqdaQ"/>
+    <process xsi:type="org.eclipse.epf.uma:CapabilityPattern" xmi:id="_k2RQ4Yx2EfC09vjaXKqdaQ" name="adquirir_materiales" guid="_k2RQ4Yx2EfC09vjaXKqdaQ" presentationName="Adquirir Materiales" breakdownElements="_lqrwYIx2EfC09vjaXKqdaQ _lqrwYYx2EfC09vjaXKqdaQ _lqrwY4x2EfC09vjaXKqdaQ _lqs-gYx2EfC09vjaXKqdaQ _H1U9gIyzEfC21eb2UrMz3g _H1U9gYyzEfC21eb2UrMz3g _H1U9g4yzEfC21eb2UrMz3g _JHlPkIyzEfC21eb2UrMz3g">
+      <presentation xmi:id="-lj6sYjrj203MRXYXcCaVTA" href="uma://-lj6sYjrj203MRXYXcCaVTA#-lj6sYjrj203MRXYXcCaVTA"/>
+    </process>
+  </org.eclipse.epf.uma:ProcessComponent>
+</xmi:XMI>

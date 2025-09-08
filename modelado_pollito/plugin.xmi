@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:org.eclipse.epf.uma="http://www.eclipse.org/epf/uma/1.0.6/uma.ecore" xmlns:org.eclipse.epf.uma.resourcemanager="http:///org/eclipse/epf/uma/resourcemanager.ecore" xmlns:epf="http://www.eclipse.org/epf" epf:version="1.5.1">
+  <org.eclipse.epf.uma.resourcemanager:ResourceManager xmi:id="_IhvpgIyxEfC21eb2UrMz3g" guid="_IhvpgIyxEfC21eb2UrMz3g">
+    <subManagers xmi:id="_IjUW0IyxEfC21eb2UrMz3g" href="uma://_k2RQ4Ix2EfC09vjaXKqdaQ#_IjUW0IyxEfC21eb2UrMz3g"/>
+    <subManagers xmi:id="_IjhyMIyxEfC21eb2UrMz3g" href="uma://_nmHiUIx2EfC09vjaXKqdaQ#_IjhyMIyxEfC21eb2UrMz3g"/>
+    <subManagers xmi:id="_IjsKQIyxEfC21eb2UrMz3g" href="uma://_4hbM4Ix2EfC09vjaXKqdaQ#_IjsKQIyxEfC21eb2UrMz3g"/>
+    <subManagers xmi:id="_Ijy38IyxEfC21eb2UrMz3g" href="uma://_qTypgIx2EfC09vjaXKqdaQ#_Ijy38IyxEfC21eb2UrMz3g"/>
+    <subManagers xmi:id="_Ij3wcIyxEfC21eb2UrMz3g" href="uma://_RPxLYIx2EfC09vjaXKqdaQ#_Ij3wcIyxEfC21eb2UrMz3g"/>
+    <subManagers xmi:id="_0--JQoy3EfC21eb2UrMz3g" href="uma://_0-FYcIy3EfC21eb2UrMz3g#_0--JQoy3EfC21eb2UrMz3g"/>
+    <resourceDescriptors xmi:id="_IjOQMIyxEfC21eb2UrMz3g" id="-VDcO9K_nHTcgwCpNpxxUUg" uri="tasks/definir_requisitos.xmi"/>
+    <resourceDescriptors xmi:id="_IjRTgIyxEfC21eb2UrMz3g" id="_k2RQ4Ix2EfC09vjaXKqdaQ" uri="capabilitypatterns/adquirir_materiales/model.xmi"/>
+    <resourceDescriptors xmi:id="_IjgkEIyxEfC21eb2UrMz3g" id="_nmHiUIx2EfC09vjaXKqdaQ" uri="capabilitypatterns/definir_requisitos/model.xmi"/>
+    <resourceDescriptors xmi:id="_IjmqsIyxEfC21eb2UrMz3g" id="_4hbM4Ix2EfC09vjaXKqdaQ" uri="capabilitypatterns/probar_puente/model.xmi"/>
+    <resourceDescriptors xmi:id="_IjwbsIyxEfC21eb2UrMz3g" id="_qTypgIx2EfC09vjaXKqdaQ" uri="capabilitypatterns/construir_puente/model.xmi"/>
+    <resourceDescriptors xmi:id="_Ij2iUIyxEfC21eb2UrMz3g" id="_RPxLYIx2EfC09vjaXKqdaQ" uri="capabilitypatterns/diseniar_puente/model.xmi"/>
+    <resourceDescriptors xmi:id="_0--JQYy3EfC21eb2UrMz3g" id="_0-FYcIy3EfC21eb2UrMz3g" uri="deliveryprocesses/ProcesoPuente/model.xmi"/>
+  </org.eclipse.epf.uma.resourcemanager:ResourceManager>
+  <org.eclipse.epf.uma:MethodPlugin xmi:id="_y67bQIxyEfC09vjaXKqdaQ" name="modelado_pollito" guid="_y67bQIxyEfC09vjaXKqdaQ">
+    <methodElementProperty xmi:id="_IhvpgoyxEfC21eb2UrMz3g" name="plugin_synFree" value="true"/>
+    <methodPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_Iho70IyxEfC21eb2UrMz3g" name="Content" guid="_Iho70IyxEfC21eb2UrMz3g">
+      <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_Iho70YyxEfC21eb2UrMz3g" name="Categories" guid="_Iho70YyxEfC21eb2UrMz3g">
+        <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_Iho70oyxEfC21eb2UrMz3g" name="Domains" guid="_Iho70oyxEfC21eb2UrMz3g"/>
+        <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_Iho704yxEfC21eb2UrMz3g" name="Disciplines" guid="_Iho704yxEfC21eb2UrMz3g"/>
+        <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_Iho71IyxEfC21eb2UrMz3g" name="RoleSets" guid="_Iho71IyxEfC21eb2UrMz3g"/>
+        <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_Iho71YyxEfC21eb2UrMz3g" name="WP Types" guid="_Iho71YyxEfC21eb2UrMz3g"/>
+        <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_Iho71oyxEfC21eb2UrMz3g" name="Tools" guid="_Iho71oyxEfC21eb2UrMz3g"/>
+        <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_Iho714yxEfC21eb2UrMz3g" name="StandardCategories" guid="_Iho714yxEfC21eb2UrMz3g"/>
+        <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_Iho72IyxEfC21eb2UrMz3g" name="CustomCategories" guid="_Iho72IyxEfC21eb2UrMz3g">
+          <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_Iho72YyxEfC21eb2UrMz3g" name="Hidden" guid="_Iho72YyxEfC21eb2UrMz3g">
+            <contentElements xsi:type="org.eclipse.epf.uma:CustomCategory" xmi:id="_Iho72oyxEfC21eb2UrMz3g" name="Custom Categories" guid="_Iho72oyxEfC21eb2UrMz3g" categorizedElements="_T7KfMIy5EfCMZ4XSzxLb7w"/>
+          </childPackages>
+          <contentElements xsi:type="org.eclipse.epf.uma:CustomCategory" xmi:id="_T7KfMIy5EfCMZ4XSzxLb7w" name="diseocategory" guid="_T7KfMIy5EfCMZ4XSzxLb7w" presentationName="DiseñoCategory" categorizedElements="_zdVS0Ix0EfC09vjaXKqdaQ _LUrNUIxzEfC09vjaXKqdaQ _7r8IcIxzEfC09vjaXKqdaQ">
+            <methodElementProperty xmi:id="_XX2ogIy5EfCMZ4XSzxLb7w" name="me_edited" value="true"/>
+          </contentElements>
+        </childPackages>
+      </childPackages>
+      <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_Iho724yxEfC21eb2UrMz3g" name="CoreContent" guid="_Iho724yxEfC21eb2UrMz3g">
+        <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_14h00IxyEfC09vjaXKqdaQ" name="Requerimientos" guid="_14h00IxyEfC09vjaXKqdaQ">
+          <methodElementProperty xmi:id="_IiJSIIyxEfC21eb2UrMz3g" name="pkg_loadCheck" value="true"/>
+          <methodElementProperty xmi:id="_IiJSIYyxEfC21eb2UrMz3g" name="me_edited" value="true"/>
+          <contentElements xsi:type="org.eclipse.epf.uma:Role" xmi:id="_b4aFYIxzEfC09vjaXKqdaQ" name="analista" guid="_b4aFYIxzEfC09vjaXKqdaQ" presentationName="Analista" briefDescription="Se encarga de obtener la lista de requisitos, como: la distancia y como camina el pollito; el tipo de material a usar; etc." responsibleFor="_hXhkAIx0EfC09vjaXKqdaQ _pHuJ4Ix0EfC09vjaXKqdaQ">
+            <methodElementProperty xmi:id="_IiJ5MIyxEfC21eb2UrMz3g" name="me_edited" value="true"/>
+          </contentElements>
+          <contentElements xsi:type="org.eclipse.epf.uma:Task" xmi:id="_33rMoIxzEfC09vjaXKqdaQ" name="definir_requisitos" guid="_33rMoIxzEfC09vjaXKqdaQ" presentationName="Definir Requisitos" briefDescription="Lista de requisitos (ejemplo: puente soporta al pollito, materiales limitados)." performedBy="_b4aFYIxzEfC09vjaXKqdaQ" output="_hXhkAIx0EfC09vjaXKqdaQ">
+            <methodElementProperty xmi:id="_IiKgQIyxEfC21eb2UrMz3g" name="me_edited" value="true"/>
+            <presentation xmi:id="-VDcO9K_nHTcgwCpNpxxUUg" href="uma://-VDcO9K_nHTcgwCpNpxxUUg#-VDcO9K_nHTcgwCpNpxxUUg"/>
+          </contentElements>
+          <contentElements xsi:type="org.eclipse.epf.uma:Task" xmi:id="_NJngQIx0EfC09vjaXKqdaQ" name="adquirir_materiales" guid="_NJngQIx0EfC09vjaXKqdaQ" presentationName="Adquirir materiales" performedBy="_b4aFYIxzEfC09vjaXKqdaQ" mandatoryInput="_hXhkAIx0EfC09vjaXKqdaQ _zdVS0Ix0EfC09vjaXKqdaQ" output="_pHuJ4Ix0EfC09vjaXKqdaQ">
+            <methodElementProperty xmi:id="_IiLHUIyxEfC21eb2UrMz3g" name="me_edited" value="true"/>
+          </contentElements>
+          <contentElements xsi:type="org.eclipse.epf.uma:Artifact" xmi:id="_hXhkAIx0EfC09vjaXKqdaQ" name="documento_de_requisitos" guid="_hXhkAIx0EfC09vjaXKqdaQ" presentationName="Documento de requisitos" briefDescription="Documento que describe como debe ser el puente">
+            <methodElementProperty xmi:id="_IiLHUYyxEfC21eb2UrMz3g" name="me_edited" value="true"/>
+          </contentElements>
+          <contentElements xsi:type="org.eclipse.epf.uma:Artifact" xmi:id="_pHuJ4Ix0EfC09vjaXKqdaQ" name="lista_y_acopio_de_materiales" guid="_pHuJ4Ix0EfC09vjaXKqdaQ" presentationName="Lista y acopio de materiales" briefDescription="Lista de materiales con las cantidades que se necesitan">
+            <methodElementProperty xmi:id="_IiLuYIyxEfC21eb2UrMz3g" name="me_edited" value="true"/>
+          </contentElements>
+        </childPackages>
+        <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_GdD-IIxzEfC09vjaXKqdaQ" name="Diseño" guid="_GdD-IIxzEfC09vjaXKqdaQ">
+          <methodElementProperty xmi:id="_IiLuYYyxEfC21eb2UrMz3g" name="pkg_loadCheck" value="true"/>
+          <methodElementProperty xmi:id="_IiLuYoyxEfC21eb2UrMz3g" name="me_edited" value="true"/>
+          <contentElements xsi:type="org.eclipse.epf.uma:Role" xmi:id="_LUrNUIxzEfC09vjaXKqdaQ" name="diseador" guid="_LUrNUIxzEfC09vjaXKqdaQ" presentationName="Diseñador" briefDescription="Este se ecarga de crear bocetos y definir la idea del puente" responsibleFor="_zdVS0Ix0EfC09vjaXKqdaQ">
+            <methodElementProperty xmi:id="_IiLuY4yxEfC21eb2UrMz3g" name="me_edited" value="true"/>
+          </contentElements>
+          <contentElements xsi:type="org.eclipse.epf.uma:Task" xmi:id="_7r8IcIxzEfC09vjaXKqdaQ" name="disear_puente" guid="_7r8IcIxzEfC09vjaXKqdaQ" presentationName="Diseñar puente" briefDescription="Boceto del puente" performedBy="_LUrNUIxzEfC09vjaXKqdaQ" mandatoryInput="_hXhkAIx0EfC09vjaXKqdaQ" output="_zdVS0Ix0EfC09vjaXKqdaQ">
+            <methodElementProperty xmi:id="_IiMVcIyxEfC21eb2UrMz3g" name="me_edited" value="true"/>
+          </contentElements>
+          <contentElements xsi:type="org.eclipse.epf.uma:Artifact" xmi:id="_zdVS0Ix0EfC09vjaXKqdaQ" name="boceto_del_puente" guid="_zdVS0Ix0EfC09vjaXKqdaQ" presentationName="Boceto del puente" briefDescription="Como debe ser el puente">
+            <methodElementProperty xmi:id="_IiMVcYyxEfC21eb2UrMz3g" name="me_edited" value="true"/>
+          </contentElements>
+        </childPackages>
+        <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_Hh8ikIxzEfC09vjaXKqdaQ" name="Implementación" guid="_Hh8ikIxzEfC09vjaXKqdaQ">
+          <methodElementProperty xmi:id="_IiMVcoyxEfC21eb2UrMz3g" name="pkg_loadCheck" value="true"/>
+          <methodElementProperty xmi:id="_IiM8gIyxEfC21eb2UrMz3g" name="me_edited" value="true"/>
+          <contentElements xsi:type="org.eclipse.epf.uma:Role" xmi:id="_z3HhQIxzEfC09vjaXKqdaQ" name="constructor" guid="_z3HhQIxzEfC09vjaXKqdaQ" presentationName="Constructor" briefDescription="Arma fisicamente el puente" responsibleFor="_uiyrcIx0EfC09vjaXKqdaQ">
+            <methodElementProperty xmi:id="_IiM8gYyxEfC21eb2UrMz3g" name="me_edited" value="true"/>
+          </contentElements>
+          <contentElements xsi:type="org.eclipse.epf.uma:Task" xmi:id="_WrzBIIx0EfC09vjaXKqdaQ" name="construir_puente" guid="_WrzBIIx0EfC09vjaXKqdaQ" presentationName="Construir puente" performedBy="_z3HhQIxzEfC09vjaXKqdaQ" mandatoryInput="_zdVS0Ix0EfC09vjaXKqdaQ _pHuJ4Ix0EfC09vjaXKqdaQ _hXhkAIx0EfC09vjaXKqdaQ" output="_uiyrcIx0EfC09vjaXKqdaQ">
+            <methodElementProperty xmi:id="_IiM8goyxEfC21eb2UrMz3g" name="me_edited" value="true"/>
+          </contentElements>
+          <contentElements xsi:type="org.eclipse.epf.uma:Artifact" xmi:id="_uiyrcIx0EfC09vjaXKqdaQ" name="puente_fsico" guid="_uiyrcIx0EfC09vjaXKqdaQ" presentationName="Puente Físico">
+            <methodElementProperty xmi:id="_IiNjkIyxEfC21eb2UrMz3g" name="me_edited" value="true"/>
+          </contentElements>
+        </childPackages>
+        <childPackages xsi:type="org.eclipse.epf.uma:ContentPackage" xmi:id="_I_En4IxzEfC09vjaXKqdaQ" name="Pruebas" guid="_I_En4IxzEfC09vjaXKqdaQ">
+          <methodElementProperty xmi:id="_IiNjkYyxEfC21eb2UrMz3g" name="pkg_loadCheck" value="true"/>
+          <methodElementProperty xmi:id="_IiNjkoyxEfC21eb2UrMz3g" name="me_edited" value="true"/>
+          <contentElements xsi:type="org.eclipse.epf.uma:Role" xmi:id="_uAmZ0IxzEfC09vjaXKqdaQ" name="tester" guid="_uAmZ0IxzEfC09vjaXKqdaQ" presentationName="Tester" briefDescription="Se encarga de realizar las pruebas con el pollito, el puente y documentar los resultados" responsibleFor="_akH9kIx0EfC09vjaXKqdaQ">
+            <methodElementProperty xmi:id="_IiNjk4yxEfC21eb2UrMz3g" name="me_edited" value="true"/>
+          </contentElements>
+          <contentElements xsi:type="org.eclipse.epf.uma:Task" xmi:id="_Y_wAwIx0EfC09vjaXKqdaQ" name="probar_puente" guid="_Y_wAwIx0EfC09vjaXKqdaQ" presentationName="Probar puente" performedBy="_uAmZ0IxzEfC09vjaXKqdaQ" mandatoryInput="_uiyrcIx0EfC09vjaXKqdaQ _hXhkAIx0EfC09vjaXKqdaQ" output="_akH9kIx0EfC09vjaXKqdaQ">
+            <methodElementProperty xmi:id="_IiNjlIyxEfC21eb2UrMz3g" name="me_edited" value="true"/>
+          </contentElements>
+          <contentElements xsi:type="org.eclipse.epf.uma:Artifact" xmi:id="_akH9kIx0EfC09vjaXKqdaQ" name="reporte_de_pruebas" guid="_akH9kIx0EfC09vjaXKqdaQ" presentationName="Reporte de pruebas" briefDescription="De que tanto camino el pollito, si se cayó y como podría mejorar el puente">
+            <methodElementProperty xmi:id="_IiOKoIyxEfC21eb2UrMz3g" name="me_edited" value="true"/>
+          </contentElements>
+        </childPackages>
+      </childPackages>
+      <childPackages xsi:type="org.eclipse.epf.uma:ProcessPackage" xmi:id="_Iho73IyxEfC21eb2UrMz3g" name="CapabilityPatterns" guid="_Iho73IyxEfC21eb2UrMz3g">
+        <childPackages xsi:type="org.eclipse.epf.uma:ProcessPackage" xmi:id="_Cxye4Ix2EfC09vjaXKqdaQ" name="Requerimientos" guid="_Cxye4Ix2EfC09vjaXKqdaQ">
+          <methodElementProperty xmi:id="_IiOKoYyxEfC21eb2UrMz3g" name="pkg_loadCheck" value="true"/>
+          <childPackages xsi:type="org.eclipse.epf.uma:ProcessComponent" xmi:id="_k2RQ4Ix2EfC09vjaXKqdaQ" href="uma://_k2RQ4Ix2EfC09vjaXKqdaQ#_k2RQ4Ix2EfC09vjaXKqdaQ"/>
+          <childPackages xsi:type="org.eclipse.epf.uma:ProcessComponent" xmi:id="_nmHiUIx2EfC09vjaXKqdaQ" href="uma://_nmHiUIx2EfC09vjaXKqdaQ#_nmHiUIx2EfC09vjaXKqdaQ"/>
+        </childPackages>
+        <childPackages xsi:type="org.eclipse.epf.uma:ProcessPackage" xmi:id="_E7IJ8Ix2EfC09vjaXKqdaQ" name="Pruebas" guid="_E7IJ8Ix2EfC09vjaXKqdaQ">
+          <methodElementProperty xmi:id="_IiX7oIyxEfC21eb2UrMz3g" name="pkg_loadCheck" value="true"/>
+          <childPackages xsi:type="org.eclipse.epf.uma:ProcessComponent" xmi:id="_4hbM4Ix2EfC09vjaXKqdaQ" href="uma://_4hbM4Ix2EfC09vjaXKqdaQ#_4hbM4Ix2EfC09vjaXKqdaQ"/>
+        </childPackages>
+        <childPackages xsi:type="org.eclipse.epf.uma:ProcessPackage" xmi:id="_GOjgsIx2EfC09vjaXKqdaQ" name="Implementación" guid="_GOjgsIx2EfC09vjaXKqdaQ">
+          <methodElementProperty xmi:id="_IihsoIyxEfC21eb2UrMz3g" name="pkg_loadCheck" value="true"/>
+          <childPackages xsi:type="org.eclipse.epf.uma:ProcessComponent" xmi:id="_qTypgIx2EfC09vjaXKqdaQ" href="uma://_qTypgIx2EfC09vjaXKqdaQ#_qTypgIx2EfC09vjaXKqdaQ"/>
+        </childPackages>
+        <childPackages xsi:type="org.eclipse.epf.uma:ProcessPackage" xmi:id="_G_xiQIx2EfC09vjaXKqdaQ" name="Diseño" guid="_G_xiQIx2EfC09vjaXKqdaQ">
+          <methodElementProperty xmi:id="_IimlIIyxEfC21eb2UrMz3g" name="pkg_loadCheck" value="true"/>
+          <childPackages xsi:type="org.eclipse.epf.uma:ProcessComponent" xmi:id="_RPxLYIx2EfC09vjaXKqdaQ" href="uma://_RPxLYIx2EfC09vjaXKqdaQ#_RPxLYIx2EfC09vjaXKqdaQ"/>
+        </childPackages>
+      </childPackages>
+    </methodPackages>
+    <methodPackages xsi:type="org.eclipse.epf.uma:ProcessPackage" xmi:id="_Iho73YyxEfC21eb2UrMz3g" name="DeliveryProcesses" guid="_Iho73YyxEfC21eb2UrMz3g">
+      <childPackages xsi:type="org.eclipse.epf.uma:ProcessComponent" xmi:id="_0-FYcIy3EfC21eb2UrMz3g" href="uma://_0-FYcIy3EfC21eb2UrMz3g#_0-FYcIy3EfC21eb2UrMz3g"/>
+    </methodPackages>
+    <methodPackages xsi:type="org.eclipse.epf.uma:ProcessPackage" xmi:id="_Iho73oyxEfC21eb2UrMz3g" name="ProcessContributions" guid="_Iho73oyxEfC21eb2UrMz3g"/>
+  </org.eclipse.epf.uma:MethodPlugin>
+</xmi:XMI>

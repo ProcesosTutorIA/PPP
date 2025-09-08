@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<org.eclipse.epf.uma:MethodConfiguration xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:org.eclipse.epf.uma="http://www.eclipse.org/epf/uma/1.0.6/uma.ecore" xmlns:epf="http://www.eclipse.org/epf" epf:version="1.5.1" xmi:id="_UzmMkIx4EfC09vjaXKqdaQ" name="pollito" guid="_UzmMkIx4EfC09vjaXKqdaQ" presentationName="Pollito">
+  <methodElementProperty xmi:id="_eQz50Yy4EfCMZ4XSzxLb7w" name="TouchedByConfigEditor" value="true"/>
+  <methodElementProperty xmi:id="_eQz50oy4EfCMZ4XSzxLb7w" name="Config_doneLoadCheckPkgs" value="_14h00IxyEfC09vjaXKqdaQ/_4hbM4Ix2EfC09vjaXKqdaQ/_Cxye4Ix2EfC09vjaXKqdaQ/_E7IJ8Ix2EfC09vjaXKqdaQ/_GOjgsIx2EfC09vjaXKqdaQ/_G_xiQIx2EfC09vjaXKqdaQ/_GdD-IIxzEfC09vjaXKqdaQ/_Hh8ikIxzEfC09vjaXKqdaQ/_I_En4IxzEfC09vjaXKqdaQ/_RPxLYIx2EfC09vjaXKqdaQ/_k2RQ4Ix2EfC09vjaXKqdaQ/_nmHiUIx2EfC09vjaXKqdaQ/_qTypgIx2EfC09vjaXKqdaQ"/>
+  <methodElementProperty xmi:id="_eQz504y4EfCMZ4XSzxLb7w" name="me_edited" value="true"/>
+  <methodPluginSelection href="uma://_y67bQIxyEfC09vjaXKqdaQ#_y67bQIxyEfC09vjaXKqdaQ"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ContentPackage" href="uma://_y67bQIxyEfC09vjaXKqdaQ#_GdD-IIxzEfC09vjaXKqdaQ"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ContentPackage" href="uma://_y67bQIxyEfC09vjaXKqdaQ#_I_En4IxzEfC09vjaXKqdaQ"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ProcessComponent" href="uma://_RPxLYIx2EfC09vjaXKqdaQ#_RPxLYIx2EfC09vjaXKqdaQ"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ProcessComponent" href="uma://_nmHiUIx2EfC09vjaXKqdaQ#_nmHiUIx2EfC09vjaXKqdaQ"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ContentPackage" href="uma://_y67bQIxyEfC09vjaXKqdaQ#_14h00IxyEfC09vjaXKqdaQ"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ProcessPackage" href="uma://_y67bQIxyEfC09vjaXKqdaQ#_G_xiQIx2EfC09vjaXKqdaQ"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ProcessPackage" href="uma://_y67bQIxyEfC09vjaXKqdaQ#_GOjgsIx2EfC09vjaXKqdaQ"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ProcessComponent" href="uma://_qTypgIx2EfC09vjaXKqdaQ#_qTypgIx2EfC09vjaXKqdaQ"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ProcessPackage" href="uma://_y67bQIxyEfC09vjaXKqdaQ#_Cxye4Ix2EfC09vjaXKqdaQ"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ProcessComponent" href="uma://_4hbM4Ix2EfC09vjaXKqdaQ#_4hbM4Ix2EfC09vjaXKqdaQ"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ProcessComponent" href="uma://_k2RQ4Ix2EfC09vjaXKqdaQ#_k2RQ4Ix2EfC09vjaXKqdaQ"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ContentPackage" href="uma://_y67bQIxyEfC09vjaXKqdaQ#_Hh8ikIxzEfC09vjaXKqdaQ"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ProcessPackage" href="uma://_y67bQIxyEfC09vjaXKqdaQ#_E7IJ8Ix2EfC09vjaXKqdaQ"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ContentPackage" href="uma://_y67bQIxyEfC09vjaXKqdaQ#_Iho724yxEfC21eb2UrMz3g"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ContentPackage" href="uma://_y67bQIxyEfC09vjaXKqdaQ#_Iho70IyxEfC21eb2UrMz3g"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ProcessPackage" href="uma://_y67bQIxyEfC09vjaXKqdaQ#_Iho73IyxEfC21eb2UrMz3g"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ContentPackage" href="uma://_y67bQIxyEfC09vjaXKqdaQ#_Iho71IyxEfC21eb2UrMz3g"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ContentPackage" href="uma://_y67bQIxyEfC09vjaXKqdaQ#_Iho70YyxEfC21eb2UrMz3g"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ContentPackage" href="uma://_y67bQIxyEfC09vjaXKqdaQ#_Iho704yxEfC21eb2UrMz3g"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ContentPackage" href="uma://_y67bQIxyEfC09vjaXKqdaQ#_Iho70oyxEfC21eb2UrMz3g"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ContentPackage" href="uma://_y67bQIxyEfC09vjaXKqdaQ#_Iho71oyxEfC21eb2UrMz3g"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ContentPackage" href="uma://_y67bQIxyEfC09vjaXKqdaQ#_Iho71YyxEfC21eb2UrMz3g"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ContentPackage" href="uma://_y67bQIxyEfC09vjaXKqdaQ#_Iho72IyxEfC21eb2UrMz3g"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ContentPackage" href="uma://_y67bQIxyEfC09vjaXKqdaQ#_Iho714yxEfC21eb2UrMz3g"/>
+  <methodPackageSelection xsi:type="org.eclipse.epf.uma:ContentPackage" href="uma://_y67bQIxyEfC09vjaXKqdaQ#_Iho72YyxEfC21eb2UrMz3g"/>
+  <processViews xsi:type="org.eclipse.epf.uma:CustomCategory" href="uma://_y67bQIxyEfC09vjaXKqdaQ#_T7KfMIy5EfCMZ4XSzxLb7w"/>
+</org.eclipse.epf.uma:MethodConfiguration>
